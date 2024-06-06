@@ -7,4 +7,4 @@ Once the module (let's just say the frontLeft module for the sake of an example)
 You then need to enter these values into lines 67-70 of your constants file, in the corresponding module places.
 IT IS EXTREMELY IMPORTANT THAT THE DRIVER HOLDS THE WHEELS AS STRAIGHT AS POSSIBLE DURING THIS TIME, AS THIS DECIDES HOW STRAIGHT THE ROBOT MOVES
 
-2. The second option is to simply go into the REV Hardware Client, make sure the robot is disabled, and twist the wheels into the forward position. On the RHC, set the angular offsets so that the wheels are at zero when facing directly forward.
+2. The second option is to simply go into the REV Hardware Client, make sure the robot is disabled, and twist the wheels into the forward position. On the RHC, set the angular offsets so that the wheels are at zero when facing directly forward. All of the angular offsets in code can be set to 0.00.
